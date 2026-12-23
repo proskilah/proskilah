@@ -7,7 +7,7 @@ I build practical tools that solve everyday problems — mostly Windows desktop 
 | Project | What it does | Stack |
 |---|---|---|
 | **[Echoz](https://github.com/proskilah/echoz)** | Per-app volume control for Windows with global hotkeys — adjust Spotify or Discord without leaving your game. Works with SteelSeries Sonar. **[Website](https://proskilah.github.io/echoz/) · [Download ⬇](https://github.com/proskilah/echoz/releases/latest)** | Python · PySide6 · WASAPI |
-| **[VibeTogether](https://github.com/proskilah/vibe-together)** | Listen to Spotify together with friends in real time — a Spicetify extension with peer-to-peer sync. | JavaScript · PeerJS |
+| **[VibeTogether](https://github.com/proskilah/vibe-together)** | Listen to Spotify in sync with your friends, like a Jam: share a code and everyone hears the same song. Free, no Premium, no server. **[Download ⬇](https://github.com/proskilah/vibe-together/releases/latest)** | JavaScript · WebRTC · Spicetify |
 | **[MediaFlow Proxy](https://github.com/proskilah/mediaflow-proxy)** | Self-hosted streaming proxy for Stremio and Real-Debrid/AllDebrid, deployable for free on Render or Hugging Face. | Python · Docker |
 
 #### 🛠️ Tech I use
