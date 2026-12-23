@@ -1,25 +1,38 @@
-### Hi, I'm proskilah 👋
+# Hi, I'm Carlos 👋
 
-I build practical tools that solve everyday problems — mostly Windows desktop utilities for gamers, small web apps and Spotify extensions.
+I make small tools that fix things that annoy me on my own PC, then share them in case they help someone else. They're free and open source.
 
-#### 🚀 Featured projects
+<table>
+<tr>
+<td width="50%" valign="top">
 
-| Project | What it does | Stack |
-|---|---|---|
-| **[Echoz](https://github.com/proskilah/echoz)** | Per-app volume control for Windows with global hotkeys — adjust Spotify or Discord without leaving your game. Works with SteelSeries Sonar. **[Website](https://proskilah.github.io/echoz/) · [Download ⬇](https://github.com/proskilah/echoz/releases/latest)** | Python · PySide6 · WASAPI |
-| **[VibeTogether](https://github.com/proskilah/vibe-together)** | Listen to Spotify in sync with your friends, like a Jam: share a code and everyone hears the same song. Free, no Premium, no server. **[Install ⬇](https://github.com/proskilah/vibe-together#install)** | JavaScript · WebRTC · Spicetify |
-| **[MediaFlow Proxy](https://github.com/proskilah/mediaflow-proxy)** | Self-hosted streaming proxy for Stremio and Real-Debrid/AllDebrid, deployable for free on Render or Hugging Face. | Python · Docker |
+### [Echoz](https://github.com/proskilah/echoz)
 
-#### 🛠️ Tech I use
+<a href="https://github.com/proskilah/echoz"><img src="https://raw.githubusercontent.com/proskilah/echoz/master/docs/mixer.png" alt="Echoz mixer window"></a>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Qt](https://img.shields.io/badge/Qt%20%2F%20PySide6-41CD52?style=flat-square&logo=qt&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+**Turn Spotify or Discord down without leaving your game.** Volume for each app on Windows, with global hotkeys. Works with SteelSeries Sonar.
 
-#### 💬 Get in touch
+[**Download**](https://github.com/proskilah/echoz/releases/latest/download/Echoz.exe) · [Website](https://proskilah.github.io/echoz/) · [Code](https://github.com/proskilah/echoz)
 
-Found a bug or have an idea? Open an issue on the relevant repository — feedback is always welcome. If one of my tools is useful to you, a ⭐ helps others find it.
+<sub>Python · PySide6 · Windows</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### [VibeTogether](https://github.com/proskilah/vibe-together)
+
+<a href="https://github.com/proskilah/vibe-together"><img src="https://raw.githubusercontent.com/proskilah/vibe-together/main/preview.png" alt="VibeTogether panel in a session with three people"></a>
+
+**Listen to Spotify in sync with your friends.** Like a Jam: share a code and everyone hears the same song. No Premium, no server.
+
+[**Install**](https://github.com/proskilah/vibe-together#install) · [Español](https://github.com/proskilah/vibe-together/blob/main/README.es.md) · [Code](https://github.com/proskilah/vibe-together)
+
+<sub>JavaScript · WebRTC · Spicetify</sub>
+
+</td>
+</tr>
+</table>
+
+Echoz started in 2025 as [Echoz Sound Mixer](https://github.com/proskilah/Echoz-SoundMixer). The first versions are still there; everything new happens in [Echoz](https://github.com/proskilah/echoz).
+
+**Found a bug or have an idea?** Open an issue in [Echoz](https://github.com/proskilah/echoz/issues/new/choose) or [VibeTogether](https://github.com/proskilah/vibe-together/issues/new/choose), in English or Spanish.
